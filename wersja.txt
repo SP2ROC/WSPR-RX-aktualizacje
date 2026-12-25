@@ -1,0 +1,11 @@
+MEUCICnyz1oIo/4IOfdYxnYVLh/mlWJD/RsQQOkTVWycDBrYAiEA8O8S+PG4KoEBBq0ErlkO0pMNdMKA9okUT4EEoiy/WJo=
+wspr-rx-v1
+2.30
+2026-12-25
+1516064
+9700de980418ebfe5b75cfc260b4faf303d5fcd11e09690bf624e6ba1411f04a
+WSPR-RX_2.30.bin
+Płytka sama sprawdza przez internet, czy jest nowa wersja, pokazuje opis zmian i aktualizuje się po kliknięciu
+Można włączyć automatyczną instalację w nocy (zakładka System)
+Nowa zakładka WEFAX: mapy pogody z Hamburga i Northwood, także automatycznie według rozkładu
+Nowa zakładka SSTV: odbiór obrazów
