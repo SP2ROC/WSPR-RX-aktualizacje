@@ -1,9 +1,9 @@
-MEUCICnyz1oIo/4IOfdYxnYVLh/mlWJD/RsQQOkTVWycDBrYAiEA8O8S+PG4KoEBBq0ErlkO0pMNdMKA9okUT4EEoiy/WJo=
+MEYCIQCHsJ+bII03LZGg7rfexO99gcJSToJublPdD+pFb7RJGAIhAIwWgbvgXy1u3O+fFHzctCC1dgvtfbSfixXbHkuUuI8n
 wspr-rx-v1
 2.30
 2026-12-25
-1516064
-9700de980418ebfe5b75cfc260b4faf303d5fcd11e09690bf624e6ba1411f04a
+1516080
+956fce295830f86bc829183bef0d9638a46faf768bc99b6255c449359014525c
 WSPR-RX_2.30.bin
 Płytka sama sprawdza przez internet, czy jest nowa wersja, pokazuje opis zmian i aktualizuje się po kliknięciu
 Można włączyć automatyczną instalację w nocy (zakładka System)
