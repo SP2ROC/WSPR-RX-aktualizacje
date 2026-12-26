@@ -1,11 +1,12 @@
-MEYCIQCHsJ+bII03LZGg7rfexO99gcJSToJublPdD+pFb7RJGAIhAIwWgbvgXy1u3O+fFHzctCC1dgvtfbSfixXbHkuUuI8n
+MEYCIQCdH5sUagHXWeul8Sle/f5bo+nUQFZqDfSVuMqDsaOtJQIhAOY1VCMe7QAOodci660mikHLdWU7Fn4dcBTy51REF1Yd
 wspr-rx-v1
-2.30
-2026-12-25
-1516080
-956fce295830f86bc829183bef0d9638a46faf768bc99b6255c449359014525c
-WSPR-RX_2.30.bin
-Płytka sama sprawdza przez internet, czy jest nowa wersja, pokazuje opis zmian i aktualizuje się po kliknięciu
-Można włączyć automatyczną instalację w nocy (zakładka System)
-Nowa zakładka WEFAX: mapy pogody z Hamburga i Northwood, także automatycznie według rozkładu
-Nowa zakładka SSTV: odbiór obrazów
+2.31
+2026-12-26
+1519936
+a32c20f708d71497900a22a7574f86f5a36f6648a90ffca09e27f1757bedf8ac
+WSPR-RX_2.31.bin
+WEFAX: wodospad z sygnałem stacji, od razu widać, czy ją słychać
+WEFAX: poprawiona rada, w Polsce w dzień Hamburg najlepiej odbierać na 7880 kHz, a nie na 13 882,5 kHz
+Zwykły wodospad na czas map, SSTV i słuchania pokazuje, że odbiornik jest zajęty (przedtem rysował przypadkowy kawałek pasma)
+Mapy WEFAX i obrazy SSTV można zapisać w telefonie z aplikacji na Androida (wersja 1.2), także poza domem
+WEFAX: krótki poradnik, jak czytać mapę pogody
