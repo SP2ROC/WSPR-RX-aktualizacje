@@ -1,8 +1,12 @@
-MEUCIAgEbprk1VcEThq/aZNUfnALSfPJRGQ0TL90rSNNQRaZAiEA7PsCygoUobtFLFpU50eSP62CcdYCsDBmm0aBwB47ucM=
+MEUCIGTXXN6tYj+YwvXxOKEiSDvrgm7UMuskswNIXm+NLSphAiEAnrAxqIWO7KBAOuhJlurqHwGis/8u+lo6ld1wKj+haGw=
 wspr-rx-v1
-2.32
+2.34
 2026-12-26
-1520144
-b948dfa17b29da040cb54a1ee7647e50b5bbabfb59f8897c7e180c12e0361f33
-WSPR-RX_2.32.bin
-WEFAX: gdy mapa z rozkładu nie zacznie się w ciągu 3 minut, odbiornik wraca do WSPR i FT8 (przedtem czekał do 24 minut)
+1530464
+dffd86dbac46cdc23ebd743ca4330779171e7121e72b573406ed29823d25ec3d
+WSPR-RX_2.34.bin
+Większe wyświetlacze OLED: 1,3 cala (SH1106), 1,54 i 2,42 cala (SSD1309) oraz 1,5 cala 128 x 128 (SSD1327, SH1107)
+Ustawienia: typ, jasność i obrót wyświetlacza oraz obraz próbny, bez ponownego uruchamiania
+SSTV: wodospad sygnału w zakładce SSTV
+SSTV: odbiornik sam zaznacza, gdzie jest sygnał obrazu, i podpowiada częstotliwość; przycisk Dostrój przestraja jednym dotknięciem
+Odbiór: przełącznik WSPR / FT8 na wodospadzie już nie znika, gdy trwa okno tylko z FT8 (np. w czasie łączności)
