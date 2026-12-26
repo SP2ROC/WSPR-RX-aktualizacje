@@ -1,18 +1,12 @@
-MEUCIQC3RVECj4K7COsjuc8hmDnQwJJHr08rrHHXKjSr/R4GlQIgH3bw6GEeTze2QbOtq/yJoZMekT5CgaXdDeAQ5uKr0AI=
+MEQCIGM87ZRvQGq/uJkc9OfQo1YyCq44FjO5xN3GJiEiSFAaAiAZobQIQngrrkUVrKyH62tIgD8DmKcXti/mTFuyzRcjPA==
 wspr-rx-v1
-2.36
+2.37
 2026-12-26
-2659616
-0d9c444816859ad6dc19306a02e852da694f01f2535f578f2e734df2e49aa54f
-WSPR-RX_2.36.bin
-Samoloty: numery lotów, pozycje na mapie i krótkie wiadomości z łącza HFDL, prosto z anteny
-Statki: wywołania cyfrowe DSC, także alarmowe, z krajem i nazwą stacji brzegowej
-JS8: rozmowy pisane przy słabych sygnałach, odbiór i nadawanie z klawiatury
-PSK31: sam znajduje i czyta do ośmiu stacji naraz
-FT4: lista odebranych stacji z krajem i odległością
-RTTY: ostrzeżenia i prognozy pogody dla statków z Hamburga jako tekst, z rozkładem audycji; także RTTY krótkofalowców
-Radiolatarnie NCDXF: które z 18 stacji na świecie słychać na 20, 17, 15, 12 i 10 m
-Kalibracja TCXO jednym przyciskiem według wzorca częstotliwości z Moskwy (RWM)
-Balony: telemetria U4B i Zachtek z własnego odbioru, pościg za wybranym balonem
-Strona: zakładki w pięciu działach, bez przewijania paska w bok, także na telefonie
-Więcej wolnej pamięci na płytce
+2676976
+7767d45d0da6d878fccc12290daf7433cb5d86e6ff1fd9e7d2650dd89a84922c
+WSPR-RX_2.37.bin
+WSJT-X na komputerze odbiera i nadaje płytką przez Wi-Fi, bez kabli i karty dźwiękowej: Na żywo, zakładka Komputer
+Działają emisje z jednym tonem, między innymi FT8, FT4 i WSPR
+Odbiór z WSJT-X można w tym czasie słuchać w głośnikach na stronie
+Nadawanie z komputera tylko na pasmach zaznaczonych w Nadajniku, STOP i BOOT przerywają je od razu
+Instrukcja: nowy rozdział o WSJT-X, krok po kroku
