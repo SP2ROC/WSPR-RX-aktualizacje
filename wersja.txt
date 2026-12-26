@@ -1,12 +1,18 @@
-MEUCIGTXXN6tYj+YwvXxOKEiSDvrgm7UMuskswNIXm+NLSphAiEAnrAxqIWO7KBAOuhJlurqHwGis/8u+lo6ld1wKj+haGw=
+MEUCIQC3RVECj4K7COsjuc8hmDnQwJJHr08rrHHXKjSr/R4GlQIgH3bw6GEeTze2QbOtq/yJoZMekT5CgaXdDeAQ5uKr0AI=
 wspr-rx-v1
-2.34
+2.36
 2026-12-26
-1530464
-dffd86dbac46cdc23ebd743ca4330779171e7121e72b573406ed29823d25ec3d
-WSPR-RX_2.34.bin
-Większe wyświetlacze OLED: 1,3 cala (SH1106), 1,54 i 2,42 cala (SSD1309) oraz 1,5 cala 128 x 128 (SSD1327, SH1107)
-Ustawienia: typ, jasność i obrót wyświetlacza oraz obraz próbny, bez ponownego uruchamiania
-SSTV: wodospad sygnału w zakładce SSTV
-SSTV: odbiornik sam zaznacza, gdzie jest sygnał obrazu, i podpowiada częstotliwość; przycisk Dostrój przestraja jednym dotknięciem
-Odbiór: przełącznik WSPR / FT8 na wodospadzie już nie znika, gdy trwa okno tylko z FT8 (np. w czasie łączności)
+2659616
+0d9c444816859ad6dc19306a02e852da694f01f2535f578f2e734df2e49aa54f
+WSPR-RX_2.36.bin
+Samoloty: numery lotów, pozycje na mapie i krótkie wiadomości z łącza HFDL, prosto z anteny
+Statki: wywołania cyfrowe DSC, także alarmowe, z krajem i nazwą stacji brzegowej
+JS8: rozmowy pisane przy słabych sygnałach, odbiór i nadawanie z klawiatury
+PSK31: sam znajduje i czyta do ośmiu stacji naraz
+FT4: lista odebranych stacji z krajem i odległością
+RTTY: ostrzeżenia i prognozy pogody dla statków z Hamburga jako tekst, z rozkładem audycji; także RTTY krótkofalowców
+Radiolatarnie NCDXF: które z 18 stacji na świecie słychać na 20, 17, 15, 12 i 10 m
+Kalibracja TCXO jednym przyciskiem według wzorca częstotliwości z Moskwy (RWM)
+Balony: telemetria U4B i Zachtek z własnego odbioru, pościg za wybranym balonem
+Strona: zakładki w pięciu działach, bez przewijania paska w bok, także na telefonie
+Więcej wolnej pamięci na płytce
