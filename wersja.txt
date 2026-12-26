@@ -1,12 +1,8 @@
-MEYCIQCdH5sUagHXWeul8Sle/f5bo+nUQFZqDfSVuMqDsaOtJQIhAOY1VCMe7QAOodci660mikHLdWU7Fn4dcBTy51REF1Yd
+MEUCIAgEbprk1VcEThq/aZNUfnALSfPJRGQ0TL90rSNNQRaZAiEA7PsCygoUobtFLFpU50eSP62CcdYCsDBmm0aBwB47ucM=
 wspr-rx-v1
-2.31
+2.32
 2026-12-26
-1519936
-a32c20f708d71497900a22a7574f86f5a36f6648a90ffca09e27f1757bedf8ac
-WSPR-RX_2.31.bin
-WEFAX: wodospad z sygnałem stacji, od razu widać, czy ją słychać
-WEFAX: poprawiona rada, w Polsce w dzień Hamburg najlepiej odbierać na 7880 kHz, a nie na 13 882,5 kHz
-Zwykły wodospad na czas map, SSTV i słuchania pokazuje, że odbiornik jest zajęty (przedtem rysował przypadkowy kawałek pasma)
-Mapy WEFAX i obrazy SSTV można zapisać w telefonie z aplikacji na Androida (wersja 1.2), także poza domem
-WEFAX: krótki poradnik, jak czytać mapę pogody
+1520144
+b948dfa17b29da040cb54a1ee7647e50b5bbabfb59f8897c7e180c12e0361f33
+WSPR-RX_2.32.bin
+WEFAX: gdy mapa z rozkładu nie zacznie się w ciągu 3 minut, odbiornik wraca do WSPR i FT8 (przedtem czekał do 24 minut)
