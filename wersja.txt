@@ -1,12 +1,11 @@
-MEQCIGM87ZRvQGq/uJkc9OfQo1YyCq44FjO5xN3GJiEiSFAaAiAZobQIQngrrkUVrKyH62tIgD8DmKcXti/mTFuyzRcjPA==
+MEQCIGquJBD/Nykl1MozoBEsUbR2SisfjtQJ6HiS0nR3N1oNAiAesvCGOieOdO7wJpy7qNug3XQ8WmD6yBPQptMM2o5SXw==
 wspr-rx-v1
-2.37
+2.38
 2026-12-26
-2676976
-7767d45d0da6d878fccc12290daf7433cb5d86e6ff1fd9e7d2650dd89a84922c
-WSPR-RX_2.37.bin
-WSJT-X na komputerze odbiera i nadaje płytką przez Wi-Fi, bez kabli i karty dźwiękowej: Na żywo, zakładka Komputer
-Działają emisje z jednym tonem, między innymi FT8, FT4 i WSPR
-Odbiór z WSJT-X można w tym czasie słuchać w głośnikach na stronie
-Nadawanie z komputera tylko na pasmach zaznaczonych w Nadajniku, STOP i BOOT przerywają je od razu
-Instrukcja: nowy rozdział o WSJT-X, krok po kroku
+2677440
+2cfe2365c6ff51354e68c5ae8a19068e3be4c9b209665af478ca03b2905596b4
+WSPR-RX_2.38.bin
+Poprawka: JS8 włącza się także po dłuższej pracy, wcześniej brakowało na niego pamięci
+Włączenie JS8, samolotów, SSTV albo WEFAX nie musi czekać na koniec dekodowania WSPR
+Gdy tryb się nie włączy, strona podaje prawdziwą przyczynę
+Słuchaj: szerokość filtra „sama” nazywa się teraz „automatyczna”
