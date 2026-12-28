@@ -1,9 +1,10 @@
-MEUCIQDsBqp1VLUP/JjNy4S5jnq+loxwP3AQpIQQxISc5Qr10wIgGQLPaJN2I9ilGWKjxNUmNzS5zvMlEfHslWe23lVEV3k=
+MEUCIBBe3KEMkJPe7EK2sy1sXrRPfF0RjehTGTJxv5xBq5XRAiEAr6qVAJnU1IPzKZD7STChiTOfs83yXdRg0PuMzgOmugo=
 wspr-rx-v1
-2.40
+2.41
 2026-12-28
-2678928
-3cfae47e999f9ac864cdb8af517449792a72c6c95034c322b635f06f9de66848
-ROC-HF_2.40.bin
-Postęp wczytywania odbiorów z ostatnich 24 godzin: procent i pasek na stronie Odbiór i w Statystykach
-Wgrywanie programu w trakcie dekodowania WSPR nie kończy się już restartem ze starą wersją
+2686368
+bb8ccb9924fc2ee47c8b73dea6c3fd8e47717606b459fab36f86f654bd943a03
+ROC-HF_2.41.bin
+Nowy ekran Łączność FT8 w dziale Nadajnik: wodospad, lista stacji, wołanie dotknięciem, ręczny wybór wiadomości i log
+Odbiornik może zostać na wybranym paśmie, zmiana pasma trwa kilka sekund
+Łączność rusza od właściwej wiadomości, gdy stacja już Cię zawołała
