@@ -1,11 +1,9 @@
-MEUCIQCY8oRKsEuyiSwYa5JvmYexsylrW6CBRH2kj/+HISGHxQIgHTdtSEEoQkrrTNMSAYvfvmQhP8WxWP5En/BdH5IjmVU=
+MEUCIQDsBqp1VLUP/JjNy4S5jnq+loxwP3AQpIQQxISc5Qr10wIgGQLPaJN2I9ilGWKjxNUmNzS5zvMlEfHslWe23lVEV3k=
 wspr-rx-v1
-2.39
-2026-12-27
-2678560
-aba979988df6a1e1cc4ffd592263f98055a4491d848ddb108237a391f4544c79
-ROC-HF_2.39.bin
-Nowa nazwa: ROC-HF. Program, ustawienia i historia zostają bez zmian
-Nowy adres http://roc-hf.local, stary http://wspr-rx.local nadal działa
-Sieć do pierwszej konfiguracji nazywa się teraz ROC-HF-setup
-Raporty do wsprnet.org i PSK Reporter mają nową nazwę i wersję programu
+2.40
+2026-12-28
+2678928
+3cfae47e999f9ac864cdb8af517449792a72c6c95034c322b635f06f9de66848
+ROC-HF_2.40.bin
+Postęp wczytywania odbiorów z ostatnich 24 godzin: procent i pasek na stronie Odbiór i w Statystykach
+Wgrywanie programu w trakcie dekodowania WSPR nie kończy się już restartem ze starą wersją
