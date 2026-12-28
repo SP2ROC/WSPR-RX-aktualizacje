@@ -1,9 +1,24 @@
-MEUCIQC0TMQn+HSBjmoPn2WkigMQjRzWXdsOVxAxsNbQq0dwjgIgffG4mF4PkdKpg41uD8kdk8L8pnQSxxScnfZsgx7IaIo=
+MEUCIQCgRhH+mgGwcCedy/2/jZNZNDUZjdNKF4xrOz2jlRJZYgIgHbLgy3C1j6VNtOWlNcxLGmxK+y4QjTh4eEiET7YhcQ4=
 wspr-rx-v1
-2.42
+2.43
 2026-12-28
-2686688
-818835550354ae0c2900ad10cce74de7c84add5f2e79f55b90c8fe47e6aef84c
-ROC-HF_2.42.bin
-Wodospad FT8 pojawia się o kilka sekund wcześniej, jeszcze przed dekodowaniem
-Na ekranie Łączność FT8 widać, kiedy czekać na pierwszy obraz
+2687248
+49acab09d7b0367976249e3a69aa39744d9b22730dad112dbbe4fc28700c9f5a
+ROC-HF_2.43.bin
+2.43: Zegar i pasek postępu nie gubią już sekund
+2.43: Przed aktualizacją widać zmiany ze wszystkich pominiętych wersji, a po niej w zakładce System
+2.42: Wodospad FT8 pojawia się o kilka sekund wcześniej, jeszcze przed dekodowaniem
+2.42: Na ekranie Łączność FT8 widać, kiedy czekać na pierwszy obraz
+2.41: Nowy ekran Łączność FT8 w dziale Nadajnik: wodospad, lista stacji, wołanie dotknięciem, ręczny wybór wiadomości i log
+2.41: Odbiornik może zostać na wybranym paśmie, zmiana pasma trwa kilka sekund
+2.41: Łączność rusza od właściwej wiadomości, gdy stacja już Cię zawołała
+2.40: Postęp wczytywania odbiorów z ostatnich 24 godzin: procent i pasek na stronie Odbiór i w Statystykach
+2.40: Wgrywanie programu w trakcie dekodowania WSPR nie kończy się już restartem ze starą wersją
+2.39: Nowa nazwa: ROC-HF. Program, ustawienia i historia zostają bez zmian
+2.39: Nowy adres http://roc-hf.local, stary http://wspr-rx.local nadal działa
+2.39: Sieć do pierwszej konfiguracji nazywa się teraz ROC-HF-setup
+2.39: Raporty do wsprnet.org i PSK Reporter mają nową nazwę i wersję programu
+2.38: Poprawka: JS8 włącza się także po dłuższej pracy, wcześniej brakowało na niego pamięci
+2.38: Włączenie JS8, samolotów, SSTV albo WEFAX nie musi czekać na koniec dekodowania WSPR
+2.38: Gdy tryb się nie włączy, strona podaje prawdziwą przyczynę
+2.38: Słuchaj: szerokość filtra „sama” nazywa się teraz „automatyczna”
