@@ -1,10 +1,9 @@
-MEUCIBBe3KEMkJPe7EK2sy1sXrRPfF0RjehTGTJxv5xBq5XRAiEAr6qVAJnU1IPzKZD7STChiTOfs83yXdRg0PuMzgOmugo=
+MEUCIQC0TMQn+HSBjmoPn2WkigMQjRzWXdsOVxAxsNbQq0dwjgIgffG4mF4PkdKpg41uD8kdk8L8pnQSxxScnfZsgx7IaIo=
 wspr-rx-v1
-2.41
+2.42
 2026-12-28
-2686368
-bb8ccb9924fc2ee47c8b73dea6c3fd8e47717606b459fab36f86f654bd943a03
-ROC-HF_2.41.bin
-Nowy ekran Łączność FT8 w dziale Nadajnik: wodospad, lista stacji, wołanie dotknięciem, ręczny wybór wiadomości i log
-Odbiornik może zostać na wybranym paśmie, zmiana pasma trwa kilka sekund
-Łączność rusza od właściwej wiadomości, gdy stacja już Cię zawołała
+2686688
+818835550354ae0c2900ad10cce74de7c84add5f2e79f55b90c8fe47e6aef84c
+ROC-HF_2.42.bin
+Wodospad FT8 pojawia się o kilka sekund wcześniej, jeszcze przed dekodowaniem
+Na ekranie Łączność FT8 widać, kiedy czekać na pierwszy obraz
