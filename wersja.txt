@@ -1,11 +1,12 @@
-MEUCIHQab6p3x3uVsApzMpKvVr4Ko3UeNNyHsvsVwMC2jKAvAiEAjFQC1xMsFKxSvJWIXngBWTaNnvkaN3Mi95tUyHGFFtY=
+MEQCIEOaEAW1Wk32xhhmn4BIlwPd3k0UfmqEa9LgcwvhrCsQAiABebMrN8vgEE9kNWmhCrDUpeP7PkDK9cscVPkiOcOTfA==
 wspr-rx-v1
 2.46
 2026-12-29
-2702880
-243ffaaa668b78286efd7f520aae6d1ff9d892cbe403ca260066c1b7341864dc
+2704208
+0860c8ea819763043358d3501bbd2fc4d552f29a4e83b490385f5c572799f01a
 ROC-HF_2.46.bin
-2.46: Skan pasma w zakładce Słuchaj: odbiornik sam przechodzi przez pasmo i wypisuje częstotliwości, na których ktoś mówi
+2.46: Skan pasma w zakładce Słuchaj: odbiornik sam przechodzi przez pasmo i wypisuje częstotliwości, na których ktoś mówi, także słabe rozmowy
+2.46: S-metr jest mniejszy i stoi tuż nad wodospadem
 2.45: S-metr ze wskazówką w zakładce Słuchaj: siła sygnału na antenie w stopniach S i dBm oraz ile dB nad szumem
 2.45: S-metr mierzy przed ARW i filtrami, więc głośność i odszumianie nie zmieniają wskazania; ostrzega o przesterowaniu
 2.45: Bez kalibracji S-metr jest orientacyjny; mając generator (np. tinySA), można go skalibrować osobno na każdym paśmie
