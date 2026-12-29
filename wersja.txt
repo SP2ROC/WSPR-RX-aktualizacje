@@ -1,10 +1,14 @@
-MEUCIQCgRhH+mgGwcCedy/2/jZNZNDUZjdNKF4xrOz2jlRJZYgIgHbLgy3C1j6VNtOWlNcxLGmxK+y4QjTh4eEiET7YhcQ4=
+MEYCIQCk0zuy4PSPhSfV2Y+Do9fMLhligVwStEh4JYRr7vEQlQIhAJrL+NPw+Y35JPF/9E+BD1j8mi9G+K/b7/Uw0ujih7ll
 wspr-rx-v1
-2.43
-2026-12-28
-2687248
-49acab09d7b0367976249e3a69aa39744d9b22730dad112dbbe4fc28700c9f5a
-ROC-HF_2.43.bin
+2.44
+2026-12-29
+2694832
+a5e3cf838510ec0dcd387cb93db6e7a94f2e86e854ab5247fff31847e2df67ce
+ROC-HF_2.44.bin
+2.44: Druga sieć Wi-Fi w Ustawieniach, np. hotspot w telefonie: odbiornik sam wybiera tę, która jest w zasięgu
+2.44: Tryb terenowy: bez znanej sieci odbiornik tworzy własną ROC-HF z hasłem i normalnie odbiera, z wodospadami i słuchaniem na żywo
+2.44: W trybie terenowym czas jest brany z telefonu, internet nie jest potrzebny
+2.44: Zegar pobiera czas z internetu pewniej: zwykle udaje się już pierwsza próba
 2.43: Zegar i pasek postępu nie gubią już sekund
 2.43: Przed aktualizacją widać zmiany ze wszystkich pominiętych wersji, a po niej w zakładce System
 2.42: Wodospad FT8 pojawia się o kilka sekund wcześniej, jeszcze przed dekodowaniem
@@ -18,7 +22,3 @@ ROC-HF_2.43.bin
 2.39: Nowy adres http://roc-hf.local, stary http://wspr-rx.local nadal działa
 2.39: Sieć do pierwszej konfiguracji nazywa się teraz ROC-HF-setup
 2.39: Raporty do wsprnet.org i PSK Reporter mają nową nazwę i wersję programu
-2.38: Poprawka: JS8 włącza się także po dłuższej pracy, wcześniej brakowało na niego pamięci
-2.38: Włączenie JS8, samolotów, SSTV albo WEFAX nie musi czekać na koniec dekodowania WSPR
-2.38: Gdy tryb się nie włączy, strona podaje prawdziwą przyczynę
-2.38: Słuchaj: szerokość filtra „sama” nazywa się teraz „automatyczna”
