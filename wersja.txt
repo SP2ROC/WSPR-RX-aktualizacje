@@ -1,10 +1,12 @@
-MEYCIQDj3CSU1DB2qKaEHO5FYSph9lPPhcH9/Mj3Rg9G69IQqgIhAOcQ+B7xxqGcM7CoVS+t3bXpLLsIitZaHMWnJgXq7Opa
+MEYCIQDW7/Fm8Eg12fKIhyZWwYPnUECT1GA9FveQzLtBLCZbEgIhAKM/rzwVTzt/2LBDPBL2OrlP6QgsSNsvGRWUfaNchl1p
 wspr-rx-v1
-2.48
+2.49
 2026-12-31
-2718352
-037593d6b51b4228c206281a732309f13fd26944d1538a09147a6549abb98456
-ROC-HF_2.48.bin
+2720304
+bea0ac8292101123dc087a45b92ea4fce6553ac7d4a2656917a007843b3037ac
+ROC-HF_2.49.bin
+2.49: Łączność FT8: do wyboru „CQ QRP” albo „CQ QRPP”, żeby inni widzieli na liście, że nadajesz małą mocą
+2.49: Łączność FT8: własna moc może iść jako krótki tekst na końcu łączności (np. „0.3W TU 73”) i trafia do logu ADIF
 2.48: Łączność FT8: gdy odbiornik ma włączony tylko WSPR, strona pisze to od razu na górze i jednym przyciskiem włącza odbiór FT8
 2.48: Łączność FT8: powód odmowy po naciśnięciu „Zacznij” jest widoczny tuż pod przyciskiem
 2.47: Zatrzymanie FT8, JS8 i autotest odbiornika nie wyłączają już po cichu automatycznego nadawania WSPR
@@ -23,5 +25,3 @@ ROC-HF_2.48.bin
 2.44: Zegar pobiera czas z internetu pewniej: zwykle udaje się już pierwsza próba
 2.43: Zegar i pasek postępu nie gubią już sekund
 2.43: Przed aktualizacją widać zmiany ze wszystkich pominiętych wersji, a po niej w zakładce System
-2.42: Wodospad FT8 pojawia się o kilka sekund wcześniej, jeszcze przed dekodowaniem
-2.42: Na ekranie Łączność FT8 widać, kiedy czekać na pierwszy obraz
