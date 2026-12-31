@@ -1,10 +1,13 @@
-MEYCIQDQC/z0UsARWIhj0j7xn5mwbuH5IRNQvm0VxBicUfuR7QIhANHyw4bbA3bseDOGzRKW6HSuGmSsjRxdUG4wt2lWyDMP
+MEYCIQDdS0ihQsci/S/Y3iunS9yTAuUMpMg1LELSV9OJ3CkPDwIhAKRS0m+0qyvwEY1ndKgv4ywvPN5uaJe0ZUI7NfwOB76J
 wspr-rx-v1
-2.46
-2026-12-30
-2712480
-901818c9d48e59b911bb9fe321f8d8ba1676db9870215593eefbb8dc6a80c274
-ROC-HF_2.46.bin
+2.47
+2026-12-31
+2717648
+c2d01f521cae6acfee0454d68ab7e0cda5e4f51ba1addcf56c394896b5243e5a
+ROC-HF_2.47.bin
+2.47: Zatrzymanie FT8, JS8 i autotest odbiornika nie wyłączają już po cichu automatycznego nadawania WSPR
+2.47: Po naciśnięciu STOP strona pisze, czy nadawanie WSPR jest nadal włączone, i pozwala to od razu zmienić
+2.47: W zakładce Nadajnik widać, kiedy i czym nadawanie WSPR było włączane i wyłączane
 2.46: Skan pasma w zakładce Słuchaj: odbiornik sam przechodzi przez pasmo i wypisuje częstotliwości, na których ktoś mówi, także słabe rozmowy
 2.46: S-metr jest mniejszy i stoi tuż nad wodospadem
 2.46: Skan nie gubi rozmów leżących między krokami, a „Zatrzymaj skan” wyłącza też słuchanie
@@ -20,8 +23,3 @@ ROC-HF_2.46.bin
 2.43: Przed aktualizacją widać zmiany ze wszystkich pominiętych wersji, a po niej w zakładce System
 2.42: Wodospad FT8 pojawia się o kilka sekund wcześniej, jeszcze przed dekodowaniem
 2.42: Na ekranie Łączność FT8 widać, kiedy czekać na pierwszy obraz
-2.41: Nowy ekran Łączność FT8 w dziale Nadajnik: wodospad, lista stacji, wołanie dotknięciem, ręczny wybór wiadomości i log
-2.41: Odbiornik może zostać na wybranym paśmie, zmiana pasma trwa kilka sekund
-2.41: Łączność rusza od właściwej wiadomości, gdy stacja już Cię zawołała
-2.40: Postęp wczytywania odbiorów z ostatnich 24 godzin: procent i pasek na stronie Odbiór i w Statystykach
-2.40: Wgrywanie programu w trakcie dekodowania WSPR nie kończy się już restartem ze starą wersją
