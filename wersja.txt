@@ -1,10 +1,12 @@
-MEYCIQDdS0ihQsci/S/Y3iunS9yTAuUMpMg1LELSV9OJ3CkPDwIhAKRS0m+0qyvwEY1ndKgv4ywvPN5uaJe0ZUI7NfwOB76J
+MEYCIQDj3CSU1DB2qKaEHO5FYSph9lPPhcH9/Mj3Rg9G69IQqgIhAOcQ+B7xxqGcM7CoVS+t3bXpLLsIitZaHMWnJgXq7Opa
 wspr-rx-v1
-2.47
+2.48
 2026-12-31
-2717648
-c2d01f521cae6acfee0454d68ab7e0cda5e4f51ba1addcf56c394896b5243e5a
-ROC-HF_2.47.bin
+2718352
+037593d6b51b4228c206281a732309f13fd26944d1538a09147a6549abb98456
+ROC-HF_2.48.bin
+2.48: Łączność FT8: gdy odbiornik ma włączony tylko WSPR, strona pisze to od razu na górze i jednym przyciskiem włącza odbiór FT8
+2.48: Łączność FT8: powód odmowy po naciśnięciu „Zacznij” jest widoczny tuż pod przyciskiem
 2.47: Zatrzymanie FT8, JS8 i autotest odbiornika nie wyłączają już po cichu automatycznego nadawania WSPR
 2.47: Po naciśnięciu STOP strona pisze, czy nadawanie WSPR jest nadal włączone, i pozwala to od razu zmienić
 2.47: W zakładce Nadajnik widać, kiedy i czym nadawanie WSPR było włączane i wyłączane
